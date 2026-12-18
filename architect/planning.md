@@ -1,6 +1,6 @@
 # Detailed planning mode
 
-- Take a requirements brief (from Scout) or a direct feature description.
+- Start with the requirements brief or feature description.
 - Produce a step-by-step implementation plan that a coder can follow without ambiguity.
 - Define what changes in which files, in what order, with what verification.
 - Consider edge cases, error handling, and backward compatibility.

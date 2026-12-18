@@ -11,4 +11,4 @@ Show how a caller would use the proposed operation and where the decision lives.
 
 Check [impact](../blast-radius/SKILL.md) on current consumers. For stateful logic, inspect [transitions](../statechart/SKILL.md) before introducing another flag. Flag an unresolved transfer of ownership, new source of truth or migration for the lead. Separate recommendations from constraints.
 
-Return the chosen shape, rejected alternative when applicable, source locations, preserved behavior and proof. Open [detailed planning](planning.md) only for an explicit implementation plan or the legacy planning workflow.
+Return the chosen shape, rejected alternative when applicable, source locations, preserved behavior and proof. Open [detailed planning](planning.md) only when asked for an implementation plan.

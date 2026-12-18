@@ -1,6 +1,6 @@
 # nStack
 
-Titan Mode coordinates engineering tasks. Each specialist can also be used independently. Existing legacy workflows are still available during evaluation.
+Use [Titan Mode](titan-mode/SKILL.md) for an engineering ticket from start to finish, or run a specialist skill on its own. Titan can delegate individual checks without configured agents.
 
 ## Run from a checkout
 
@@ -12,6 +12,7 @@ Ask the host to read [Titan Mode](titan-mode/SKILL.md) with the project as its w
 /spec Derive acceptance criteria from this ticket. Stop before coding.
 /ownership Trace who writes the saved preference and who restores it.
 /review Compare this branch with its target. Leave the files alone.
+/review Check my staged and unstaged changes for regressions.
 /no-comments Clean up narration introduced in my patch.
 ```
 
