@@ -1,1 +1,0 @@
-/Users/nileshteji/dot-files/skills/gstack/context-save/SKILL.md

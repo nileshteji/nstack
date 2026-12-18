@@ -1,1 +1,0 @@
-/Users/nileshteji/dot-files/skills/gstack/setup-deploy/SKILL.md
